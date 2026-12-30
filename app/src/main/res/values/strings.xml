@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Schedul-ER</string>
+    <string name="splash_tagline">A Lostrep Initiative</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_notice_board">Notice Board</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="action_today">Today</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_create_account">Create account</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_add_event">Add event</string>
+    <string name="action_bulk_delete">Bulk delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_back_calendar">Back to calendar</string>
+    <string name="label_reminders">Reminders</string>
+    <string name="label_reminders_sub">Each event appears here 14 days before its day.</string>
+    <string name="label_legend">Shaded events are inside their 2-week reminder window. Outlined dots are further away.</string>
+    <string name="label_monthly_report">Monthly Events Report</string>
+    <string name="label_copy_report">Copy report</string>
+    <string name="label_class_noticeboard">Class noticeboard</string>
+    <string name="label_class_timetable">Class Timetable</string>
+    <string name="label_profile">Profile</string>
+    <string name="label_signed_out_calendar">Sign in with your TKMCE class account to view your class calendar and post notices.</string>
+    <string name="label_signed_out_notices">Sign in with your TKMCE class account to view and post notices.</string>
+    <string name="label_signed_out_timetable">Sign in to view the class timetable.</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_open_profile">Open profile</string>
+    <string name="cd_monthly_report">Monthly events report</string>
+    <string name="cd_app_logo">Schedul-ER logo</string>
+    <string name="cd_close_dialog">Close</string>
+</resources>

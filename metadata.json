@@ -1,0 +1,6 @@
+{
+  "name": "Schedul-ER",
+  "description": "Four-class academic calendar, notice board with polls, and weekly timetable for TKMCE ER batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
